@@ -2,91 +2,94 @@
 
 ## Project Overview
 
-Customer churn is a major challenge in the banking industry, as losing existing customers directly impacts profitability and long-term growth. This project presents an end-to-end Customer Churn Prediction System that combines Machine Learning, MySQL, Power BI, Streamlit, and Google Gemini AI to identify customers at risk of leaving and provide actionable retention strategies.
+Customer retention plays a crucial role in business success. This project leverages Machine Learning and Data Analytics techniques to identify customers who are likely to discontinue services. The system combines predictive modeling, visualization, and AI-powered recommendations to help businesses improve customer retention strategies.
 
-Developed as a Project-Based Learning (PBL) project for B.Sc. Data Science, the solution transforms raw customer data into predictive insights, interactive dashboards, and real-time decision support tools.
+## Technology Stack
 
-## Objectives
-
-* Predict customer churn using Machine Learning models.
-* Identify key factors influencing customer attrition.
-* Provide interactive business intelligence dashboards.
-* Generate AI-powered customer retention recommendations.
-* Enable real-time churn prediction through a web application.
-
-## Technologies Used
-
-* Python
-* MySQL
-* Power BI
-* Streamlit
-* Scikit-learn
-* XGBoost
-* SMOTE
-* Google Gemini AI
+- Python
+- MySQL
+- Power BI
+- Streamlit
+- Scikit-learn
+- XGBoost
+- SMOTE
+- Google Gemini AI
 
 ## Dataset
 
-The project uses the Bank Customer Churn Modelling dataset containing 10,000 customer records and demographic, financial, and behavioral attributes.
+The project utilizes the Bank Customer Churn Modelling Dataset containing 10,000 customer records with demographic, financial, and behavioral attributes. The dataset was analyzed and processed to identify factors influencing customer churn.
 
 ## Machine Learning Models
 
-The following models were developed and evaluated:
+The following models were implemented and evaluated:
 
-* Logistic Regression
-* Decision Tree
-* Random Forest
-* XGBoost
+- Logistic Regression
+- Decision Tree
+- Random Forest
+- XGBoost
 
-Random Forest was selected as the final model based on its strong overall performance and AUC score.
+Among these models, Random Forest was selected as the final model due to its strong predictive performance and AUC score.
 
 ## Key Features
 
-* Customer churn prediction
-* Data preprocessing and feature engineering
-* Class imbalance handling using SMOTE
-* Exploratory Data Analysis (EDA)
-* Interactive Power BI dashboard
-* Streamlit web application
-* AI-generated retention recommendations
+- Customer churn prediction
+- Data preprocessing and feature engineering
+- Class imbalance handling using SMOTE
+- Exploratory Data Analysis (EDA)
+- Interactive Power BI dashboard
+- Streamlit web application
+- AI-powered retention recommendations
 
 ## Power BI Dashboard
 
-The Power BI dashboard provides visual insights into:
+The Power BI dashboard provides valuable business insights including:
 
-* Churn distribution
-* Geographic analysis
-* Gender analysis
-* Age-based churn trends
-* Customer activity analysis
-* Business KPIs
+- Churn distribution analysis
+- Geographic customer segmentation
+- Gender-based churn comparison
+- Age-wise churn trends
+- Customer activity insights
+- Business KPI monitoring
 
 ## Streamlit Web Application
 
 The web application allows users to:
 
-* Enter customer details
-* Predict churn probability
-* View risk classification
-* Generate AI-powered retention recommendations
+- Enter customer information
+- Predict churn probability
+- View customer risk classification
+- Generate AI-powered retention suggestions
+- Analyze prediction outcomes interactively
 
 ## Project Outcomes
 
-* Achieved high predictive performance using Machine Learning.
-* Identified age, number of products, and account balance as major churn indicators.
-* Developed a complete decision-support system for customer retention.
-* Integrated analytics, machine learning, visualization, and AI into a single workflow.
+- Achieved strong predictive performance using Machine Learning techniques.
+- Identified age, account balance, and product usage as significant churn indicators.
+- Developed a complete customer retention decision-support system.
+- Integrated analytics, machine learning, business intelligence, and AI into a single workflow.
 
 ## Repository Contents
 
-* Dataset
-* Processed Prediction Dataset
-* Python Source Code
-* SQL Scripts
-* Trained Model Files
-* Streamlit Application
-* Power BI Dashboard
-* EDA Visualizations
-* Project Report
-* Presentations
-* Demo Video
+- Dataset
+- Processed Prediction Dataset
+- Python Source Code
+- SQL Scripts
+- Trained Model Files
+- Streamlit Application
+- Power BI Dashboard
+- EDA Visualizations
+- Project Report
+- Presentation Files
+- Demo Video
+
+## Contributors
+
+- Kanak Ghanekar
+- Dipannita Pramanik
+- Sanjivani Sathe
+- Anant Singhal
+- Gouri Juvekar
+
+## Acknowledgements
+
+This project was developed as a collaborative academic project focused on customer churn prediction and customer retention analysis using Machine Learning, Business Intelligence, and AI technologies.
